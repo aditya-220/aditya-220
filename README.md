@@ -31,11 +31,11 @@
 ## Latest Jaipur Guides (`akppfsheild.com/feed/`)
 
 <!-- BLOG-POST-LIST:START -->
-- [PPF Coating Price in Jaipur](https://akppfsheild.com/ppf-coating-price-jaipur/)
-- [Ceramic Coating in Jaipur](https://akppfsheild.com/ceramic-coating-jaipur/)
-- [Car Detailing in Jaipur](https://akppfsheild.com/car-detailing-jaipur/)
-- [Graphene Coating in Jaipur](https://akppfsheild.com/graphene-coating-jaipur/)
-- [Paint Protection Film Cost in Jaipur](https://akppfsheild.com/paint-protection-film-cost-jaipur/)
+- [Paint Protection Film Cost Jaipur Guide](https://akppfsheild.com/paint-protection-film-cost-jaipur/)
+- [Graphene Coating Jaipur vs Ceramic](https://akppfsheild.com/graphene-coating-jaipur/)
+- [Car Detailing Jaipur: Complete Guide](https://akppfsheild.com/car-detailing-jaipur/)
+- [Ceramic Coating Jaipur: 9H and 10H Guide](https://akppfsheild.com/ceramic-coating-jaipur/)
+- [PPF Coating Price Jaipur: 2026 Guide](https://akppfsheild.com/ppf-coating-price-jaipur/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
