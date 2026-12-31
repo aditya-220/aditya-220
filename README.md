@@ -1,19 +1,61 @@
-<h1>Hi 👋, I'm Aditya</h1>
-<p>A passionate software developer.</p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=aditya&show_icons=true&locale=en" alt="aditya" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aditya&" alt="aditya" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=aditya&show_icons=true&locale=en&layout=compact" alt="aditya" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aditya" alt="aditya" /></a></p>
+<div align="center">
+
+# Hi there, I'm Aditya Khandelwal 👋
+
+### Full-Stack Web Developer · AI & Data Science · Founder @ [AK PPF Shield](https://akppfsheild.com/)
+
+[![Website](https://img.shields.io/badge/Website-akppfsheild.com-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akppfsheild.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-aditya--220-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aditya-220)
+[![Email](https://img.shields.io/badge/Email-khandelyaditya%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khandelyaditya@gmail.com)
+
+![Location](https://img.shields.io/badge/Location-Jaipur%2C%20India-FF6B00?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Web%20Dev%20%7C%20AI%20%7C%20SEO-00C853?style=flat-square)
+
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 🔭 Currently building & scaling **[AK PPF Shield](https://akppfsheild.com/)** — Jaipur's premier automotive Paint Protection Film (PPF), Ceramic Coating & Detailing studio web platform.
+- 🌱 Exploring **AI, Data Science, Technical SEO, and High-Conversion Web Architecture**.
+- 💻 Core stack: **C/C++ · Java · PHP · SQL · JavaScript · WordPress · Elementor · Firebase Auth**.
+- 📫 Reach me at **[khandelyaditya@gmail.com](mailto:khandelyaditya@gmail.com)**.
+
+---
+
+### 🚀 Featured Project
+
+#### 🛡️ [ak-ppf-shield-studio](https://github.com/aditya-220/ak-ppf-shield-studio)
+Production WordPress + Elementor suite for **[akppfsheild.com](https://akppfsheild.com/)** featuring custom luxury showcase templates, interactive PPF visualizer, local SEO schema markup, WebP media pipeline, and Google Apps Script integrations.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,php,mysql,js,html,css,wordpress,firebase,git,github" alt="Tech Stack" />
+</p>
+
+---
+
+### 📝 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+### 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aditya-220/aditya-220/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aditya-220/aditya-220/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aditya-220/aditya-220/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ in Jaipur, India · <a href="https://akppfsheild.com/">akppfsheild.com</a></sub>
+</div>
