@@ -22,3 +22,5 @@ jobs:
           feed_list: "https://akppfsheild.com/feed/"
           max_post_count: 5
           commit_message: "chore: update latest blog posts from akppfsheild.com"
+          committer_username: "aditya-220"
+          committer_email: "guptaditt@gmail.com"

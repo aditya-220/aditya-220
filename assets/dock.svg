@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Developer OS Quick Dock">
+  <defs>
+    <linearGradient id="dockBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="50%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="dockBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DFC07D" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#DFC07D" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#DFC07D" stop-opacity="0.2"/>
+    </linearGradient>
+    <style>
+      .dock-label {
+        font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        fill: #DFC07D;
+      }
+      .dock-val {
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        fill: #F5F2EB;
+      }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="1184" height="56" rx="16" fill="url(#dockBg)" stroke="url(#dockBorder)" stroke-width="1"/>
+  <circle cx="40" cy="36" r="4" fill="#22C55E"/>
+  <text class="dock-label" x="56" y="40">SYSTEM</text>
+  <text class="dock-val" x="128" y="40">Developer OS v2.0</text>
+  <line x1="290" y1="22" x2="290" y2="50" stroke="#DFC07D" stroke-opacity="0.22"/>
+  <text class="dock-label" x="318" y="40">FLAGSHIP</text>
+  <text class="dock-val" x="406" y="40">akppfsheild.com</text>
+  <line x1="560" y1="22" x2="560" y2="50" stroke="#DFC07D" stroke-opacity="0.22"/>
+  <text class="dock-label" x="588" y="40">BASE</text>
+  <text class="dock-val" x="644" y="40">Jaipur, Rajasthan, IN</text>
+  <line x1="840" y1="22" x2="840" y2="50" stroke="#DFC07D" stroke-opacity="0.22"/>
+  <text class="dock-label" x="868" y="40">STATUS</text>
+  <text class="dock-val" x="940" y="40">Open to Opportunities</text>
+</svg>

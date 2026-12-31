@@ -1,0 +1,44 @@
+name: Update Live Bento Dashboard
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_bento.py"
+      - ".github/workflows/update-bento.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-bento:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live Bento SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_bento.py
+
+      - name: Commit updated Bento SVG
+        run: |
+          git config user.name "aditya-220"
+          git config user.email "guptaditt@gmail.com"
+          git add assets/bento-live.svg
+          if git diff --cached --quiet; then
+            echo "No changes to assets/bento-live.svg"
+          else
+            git commit -m "chore: update live bento telemetry dashboard"
+            git push
+          fi
