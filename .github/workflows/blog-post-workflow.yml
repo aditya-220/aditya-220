@@ -1,8 +1,8 @@
-name: Latest blog post workflow
+name: Latest Blog Post Workflow
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -10,14 +10,15 @@ permissions:
 
 jobs:
   update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+    name: Update README with latest posts from akppfsheild.com
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Pull in blog posts from akppfsheild.com
+
+      - name: Pull latest RSS posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://akppfsheild.com/feed/"
           max_post_count: 5
-          commit_message: "docs: update README with latest blog posts"
+          commit_message: "chore: update latest blog posts from akppfsheild.com"
